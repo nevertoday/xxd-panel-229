@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 229｜Folk-Modern Quiet Miniature: distils only the most recognisable outline and relationship in a photo into a small, quiet, nostalgic folk-modern illustration — rounded, simplified forms with a touch of naive charm, flat perspective and decorative balance, where what is left undrawn also tells the story — painted in opaque powdery gouache with crayon grain, dry brush, slight print misregistration and paper texture, in a soft limited pastel palette of two to four colours from the photo (powder blue, warm ivory, plant green, a little coral red), set in abundant white space with a few small, light words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-229 or asks for folk-modern, nostalgic gouache miniature or quiet pastel illustration with lots of white space from a photo.",
-  "short_description": "新民艺留白：把照片的灵魂收成一小块圆润、粉彩、安静怀旧的民艺插画",
+  "short_description": "粉彩小静物·干刷水粉·烘焙油纸：把照片的灵魂收成一小块圆润、粉彩、安静怀旧的民艺插画",
   "zh-CN": {
-    "name": "新民艺留白",
+    "name": "粉彩小静物·干刷水粉·烘焙油纸",
+    "old_name": "新民艺留白",
+    "open": "满屏的菜摊和暗黑餐馆，落到纸上就缩成了一角小画。原图里没有的绿叶和猫，反倒被添了进来。",
+    "points": [
+      {
+        "title": "给餐厅空出整个左上角",
+        "text": "餐厅那张原照里，暗色顶棚和桌椅塞满了画面。成品把桌椅、格栅和吊灯画在中偏右，左上整片空着。白底把高矮衬了出来，浅黄格栅立得更高，吊灯的错落也分明。",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "蜡笔杯里装着写实咖啡",
+        "text": "黑咖啡那张，杯沿和影子用淡蓝蜡笔刷出来，边缘毛糙满是颗粒。外面只是平平几道蜡笔线，杯里那汪油亮咖啡倒真得能端起来喝。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "米白纸和灰绿枝叶用来托底，一小团暖橙或蛋黄负责抢眼。写提示词时定两到四种粉彩，让主体偏在一角。底子够素，暖色就跳出来了。",
+    "trick_prompt": "米白颗粒纸底大面积留白，主体偏心放小；用不透明粉质水粉和蜡笔干刷上色，边缘略毛糙，取原图两到四种低饱和粉彩。",
+    "when": "背景发暗或者堆得太满的日常照：一盘早餐、一杯咖啡、昏暗餐馆或菜摊。",
     "tagline": "把照片的灵魂收成一小块圆润、粉彩、安静怀旧的新民艺插画。",
     "look": "只留下照片里最能认出的外轮廓、比例和关系，画成一小块安静的新民艺插画：造型圆润简化，带一点稚拙，透视扁平，细节是象征性的，没画出来的部分也在讲故事。用不透明的粉质水粉、蜡笔颗粒和干刷来画，保留纸纹、略不均匀的着色、微小的套印偏差和不太整齐的边。颜色是从照片里取的两到四种低饱和粉彩，多半是粉蓝、暖象牙白、植物绿，再点一点珊瑚红。主体很小，四周是极大量留白，边角放几处小而轻的字。",
     "traits": [
