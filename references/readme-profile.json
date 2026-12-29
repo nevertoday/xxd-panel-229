@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 229｜Folk-Modern Quiet Miniature: distils only the most recognisable outline and relationship in a photo into a small, quiet, nostalgic folk-modern illustration — rounded, simplified forms with a touch of naive charm, flat perspective and decorative balance, where what is left undrawn also tells the story — painted in opaque powdery gouache with crayon grain, dry brush, slight print misregistration and paper texture, in a soft limited pastel palette of two to four colours from the photo (powder blue, warm ivory, plant green, a little coral red), set in abundant white space with a few small, light words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-229 or asks for folk-modern, nostalgic gouache miniature or quiet pastel illustration with lots of white space from a photo.",
+  "skill_description": "XXD Panel 229｜Pastel Still Life · Dry-Brush Gouache · Baking Paper: distils only the most recognisable outline and relationship in a photo into a small, quiet, nostalgic folk-modern illustration — rounded, simplified forms with a touch of naive charm, flat perspective and decorative balance, where what is left undrawn also tells the story — painted in opaque powdery gouache with crayon grain, dry brush, slight print misregistration and paper texture, in a soft limited pastel palette of two to four colours from the photo (powder blue, warm ivory, plant green, a little coral red), set in abundant white space with a few small, light words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-229 or asks for folk-modern, nostalgic gouache miniature or quiet pastel illustration with lots of white space from a photo. Formerly Folk-Modern Quiet Miniature.",
   "short_description": "粉彩小静物·干刷水粉·烘焙油纸：把照片的灵魂收成一小块圆润、粉彩、安静怀旧的民艺插画",
   "zh-CN": {
     "name": "粉彩小静物·干刷水粉·烘焙油纸",
@@ -42,7 +42,24 @@
     ]
   },
   "en": {
-    "name": "Folk-Modern Quiet Miniature",
+    "name": "Pastel Still Life · Dry-Brush Gouache · Baking Paper",
+    "old_name": "Folk-Modern Quiet Miniature",
+    "open": "A market stall and a dark restaurant fill the frame, then shrink to a little corner picture on paper. Green leaves and a cat, missing from the original photo, have been added instead.",
+    "points": [
+      {
+        "title": "Leave the whole upper-left corner open",
+        "text": "In the original restaurant photo, the dark ceiling, tables and chairs fill the frame. The finished image places the tables and chairs, screens and pendant lights in the middle, slightly to the right, leaving the whole upper-left corner empty. The off-white ground brings out the different heights: the pale yellow screens rise higher, and the pendant lights fall into a clear stagger.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "Realistic coffee in a crayon-drawn cup",
+        "text": "In the black coffee image, pale blue crayon brushes in the rim and shadow, leaving rough, grainy edges. Outside the cup, there are only a few simple crayon lines; inside, the glossy coffee looks real enough to drink.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "An off-white ground and grey-green leaves make a quiet base; a small dab of warm orange or egg-yolk yellow catches the eye. When you write the prompt, choose two to four pastel colours and place the subject off to one corner. With such a plain ground, the warm colour pops.",
+    "trick_prompt": "Large areas of empty space on a grainy off-white paper ground, with a small subject placed off-centre in one corner; colour it with opaque, powdery gouache and dry crayon, with slightly rough edges, using two to four low-saturation pastel colours from the original image.",
+    "when": "Everyday photos with a dark or cluttered background: a plate of breakfast, a cup of coffee, a dim restaurant or a market stall.",
     "tagline": "Distils a photo into a small, rounded, pastel folk-modern illustration, quiet and nostalgic.",
     "look": "Only the most recognisable outline, proportions and relationships in your photo are kept and painted as a small, quiet folk-modern illustration: rounded, simplified forms with a touch of naivety, flat perspective and symbolic details, where what is left out also tells the story. It is painted in opaque, powdery gouache with crayon grain and dry brush, keeping paper texture, slightly uneven colour, small misregistration and imperfect edges. Colours are two to four soft, low-saturation pastels from the photo, usually powder blue, warm ivory and plant green, with a small touch of coral red. The subject is tiny, surrounded by a great deal of white space, with a few small, light words at the edges.",
     "traits": [
@@ -65,16 +82,33 @@
     ]
   },
   "ja": {
-    "name": "新民芸の静かな余白",
-    "tagline": "写真の魂を、丸みのあるパステルの、静かで懐かしい新民芸風の小さな挿画にします。",
+    "name": "パステル小静物・ガッシュのかすれ塗り・クッキングシート",
+    "old_name": "新民芸の静かな余白",
+    "open": "野菜売り場や暗いレストランの風景も、紙の上では隅の小さな絵になります。元の写真にはなかった緑の葉や猫まで、描き加えられています。",
+    "points": [
+      {
+        "title": "レストランの左上をまるごと空ける",
+        "text": "レストランの元の写真では、暗い天井とテーブルや椅子が画面いっぱいです。完成した絵では、テーブルや椅子、格子、吊り下げ照明が中央より少し右に描かれ、左上は広く空いています。生成り色の背景が高さの違いを引き立て、淡い黄色の格子はより高く見え、吊り下げ照明の段違いもはっきりします。",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "クレヨン画のカップに、写実的なコーヒー",
+        "text": "ブラックコーヒーの絵では、カップの縁や影が淡い青のクレヨンで描かれ、輪郭は毛羽立ち、粒子感があります。カップの外側は、クレヨンの線が数本、平たく引かれているだけ。それなのに中のつややかなコーヒーは、今にも飲めそうなほど本物そっくりです。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "生成り色の紙と灰緑色の枝葉を土台にして、オレンジ色か黄身色の小さなかたまりを目立たせます。プロンプトを書くときは、パステルカラーを2〜4色に絞って、主役を隅に寄せます。背景がシンプルだから、暖色がぱっと浮かびます。",
+    "trick_prompt": "生成り色の粒子感のある紙、大きく余白を取り、主役は小さく中心からずらして配置。不透明で粉っぽいガッシュとクレヨンのかすれ塗りで着色し、縁を少し不揃いにする。元の写真をもとに、低彩度のパステルカラーを2〜4色選ぶ。",
+    "when": "背景が暗かったり、ものが詰め込まれたりした日常の写真。朝食の皿、コーヒー1杯、暗いレストランや野菜売り場など。",
+    "tagline": "写真の魂を、小さく丸みのある、静かで懐かしいパステルカラーの新民芸風イラストに凝縮します。",
     "look": "写真でいちばん見分けのつく輪郭、比率、関係だけを残し、小さく静かな新民芸風の挿画に描きます。形は丸く簡略化され、少し素朴で、遠近は平たく、細部は象徴的で、描かなかった部分も物語に加わります。不透明で粉っぽいガッシュ、クレヨンの粒子、ドライブラシで描き、紙の目、少しむらのある塗り、わずかな版ずれ、整いきらない縁を残します。色は写真から取った低彩度のパステル二〜四色で、たいていは粉っぽい青、暖かな象牙色、植物の緑に、ほんの少しのコーラルレッド。主役はとても小さく、まわりは非常に広い余白で、隅に小さく軽い文字が少し入ります。",
     "traits": [
-      "新民芸",
-      "丸い簡略化",
-      "粉っぽいガッシュ",
-      "クレヨンの粒子",
+      "新民芸風",
+      "丸みのある形に簡略化",
+      "粉っぽい質感のガッシュ",
+      "ざらっとしたクレヨンの質感",
       "たっぷりの余白",
-      "低彩度のパステル"
+      "低彩度のパステルカラー"
     ],
     "good": [
       "暮らしの気配がある静かな場面：窓辺の花瓶、庭の洗濯物、田舎の小道",
@@ -88,16 +122,33 @@
     ]
   },
   "ko": {
-    "name": "신민예 여백",
-    "tagline": "사진의 영혼을 둥글고 파스텔빛인, 조용하고 향수 어린 신민예 작은 삽화로 담습니다.",
+    "name": "파스텔 정물 · 과슈 드라이 브러시 · 베이킹 페이퍼",
+    "old_name": "신민예 여백",
+    "open": "채소 좌판과 어두운 식당이 화면을 가득 채웠다가, 종이 위에서는 구석의 작은 그림으로 줄어들어요. 원본 사진에는 없던 초록 잎과 고양이가 오히려 새로 들어왔어요.",
+    "points": [
+      {
+        "title": "식당 그림 왼쪽 위를 비워 두기",
+        "text": "식당 원본 사진은 어두운 천장과 테이블, 의자가 화면을 빼곡히 채워요. 그림에서는 테이블과 의자, 격자 칸막이와 조명을 가운데에서 오른쪽에 그려 놓고 왼쪽 위는 넓게 비워 둬요. 흰 바탕이 높낮이를 드러내서 연노란 격자 칸막이는 더 높이 서 보이고, 서로 다른 높이로 매달린 조명도 또렷해요.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "크레용 컵 안의 진짜 같은 커피",
+        "text": "블랙커피 그림은 컵 가장자리와 그림자를 연한 파란색 크레용으로 칠해 가장자리가 거칠고 알갱이가 잔뜩 보여요. 바깥쪽은 크레용 선 몇 개로 평평하게 그렸는데, 컵 안의 윤기 나는 커피는 당장 들어 올려 마실 수 있을 만큼 진짜 같아요.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "미색 종이와 회녹색 가지를 바탕으로 깔고, 작은 덩어리의 따뜻한 주황색이나 달걀노른자색으로 시선을 끌어요. 프롬프트에 파스텔 색을 두 가지에서 네 가지 사이로 정하고, 주인공을 한쪽 구석에 작게 배치해요. 바탕이 수수하면 따뜻한 색이 도드라져요.",
+    "trick_prompt": "미색 알갱이 종이 바탕, 넓은 여백, 한쪽으로 치우쳐 작게 놓인 주인공, 불투명하고 분말감 있는 과슈와 크레용의 마른 붓질로 채색, 가장자리는 약간 거칠게, 원본 사진에서 뽑은 채도 낮은 파스텔 색 두 가지에서 네 가지 사이.",
+    "when": "배경이 어둡거나 물건이 너무 빽빽한 일상 사진: 아침 식사 한 접시, 커피 한 잔, 어두운 식당이나 채소 가게.",
+    "tagline": "사진의 영혼을 작고 둥근 파스텔 신민예풍 삽화로 담아 조용하고 향수를 불러일으키는 느낌을 살려요.",
     "look": "사진에서 가장 알아보기 쉬운 윤곽, 비례, 관계만 남겨 작고 조용한 신민예풍 삽화로 그립니다. 형태는 둥글고 단순하며 조금 서툴고, 원근은 납작하고, 세부는 상징적이며, 그리지 않은 부분도 이야기에 참여합니다. 불투명하고 분가루 같은 과슈, 크레용 입자, 마른 붓질로 그려 종이결, 약간 고르지 않은 채색, 미세한 판 어긋남, 덜 가지런한 가장자리를 남깁니다. 색은 사진에서 가져온 저채도 파스텔 두세 가지에서 네 가지로, 대개 분홍빛 도는 파랑, 따뜻한 상아색, 식물 초록에 산호 빨강을 조금 더합니다. 주인공은 아주 작고 주변은 매우 넓은 여백이며, 모서리에 작고 가벼운 글자가 조금 들어갑니다.",
     "traits": [
-      "신민예",
-      "둥근 단순화",
-      "분가루 같은 과슈",
-      "크레용 입자",
+      "신민예풍",
+      "둥근 형태로 단순화",
+      "분말감 있는 과슈",
+      "크레용의 알갱이 질감",
       "아주 넓은 여백",
-      "저채도 파스텔"
+      "채도가 낮은 파스텔 색"
     ],
     "good": [
       "생활의 기운이 있는 조용한 장면: 창가의 꽃병, 마당에 넌 빨래, 시골길",
@@ -111,16 +162,33 @@
     ]
   },
   "ar": {
-    "name": "منمنمة شعبية حديثة هادئة",
-    "tagline": "يكثّف روح الصورة في رسم شعبي حديث صغير مستدير الأشكال بألوان الباستيل، هادئ ومفعم بالحنين.",
+    "name": "طبيعة صامتة صغيرة بالباستيل · غواش بفرشاة شبه جافة · ورق خبز",
+    "old_name": "منمنمة شعبية حديثة هادئة",
+    "open": "سوق خضار مزدحم ومطعم قاتم يشغلان الشاشة كلها، لكنهما على الورق ينكمشان إلى رسمة صغيرة في زاوية. أُضيفت إليها أوراق خضراء وقطّة لم تكن في الصورة الأصلية.",
+    "points": [
+      {
+        "title": "مساحة خالية في أعلى يسار المطعم",
+        "text": "في الصورة الأصلية للمطعم، يملأ السقف الداكن والطاولات والكراسي المشهد. أما الرسمة، فتضع الطاولات والكراسي والفواصل الشبكية والمصابيح المعلّقة قرب الوسط إلى اليمين، وتترك أعلى اليسار خالياً بالكامل. تُظهر الخلفية البيضاء اختلاف الارتفاعات؛ فالفواصل الصفراء الفاتحة تبدو أطول، ويبرز تفاوت ارتفاع المصابيح المعلّقة.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "قهوة واقعية في فنجان مرسوم بألوان الشمع",
+        "text": "في رسمة القهوة السوداء، رُسمت حافة الفنجان والظلال بفرك جاف بالألوان الشمعية الزرقاء الفاتحة، بحواف خشنة وملمس محبّب. حول الفنجان بضعة خطوط شمعية مسطّحة فحسب، أما القهوة اللامعة في الداخل فتبدو حقيقية إلى حدّ أنك تكاد ترفع الفنجان وتشربها.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "اجعل الورق العاجي الفاتح والأغصان الخضراء الرمادية قاعدة هادئة، ودع كتلة صغيرة بلون برتقالي دافئ أو بلون صفار البيض تلفت الأنظار. عند كتابة الموجّه، اختر من لونين إلى أربعة ألوان باستيل، وضع العنصر الرئيسي صغيراً ومنحازاً إلى إحدى الزوايا. عندما تكون الخلفية بسيطة، تبرز الألوان الدافئة.",
+    "trick_prompt": "خلفية من ورق عاجي فاتح محبّب، ومساحة بيضاء واسعة، والعنصر الرئيسي صغير ومنحاز عن المركز؛ تلوين بغواش مسحوقي معتم وفرك جاف بالألوان الشمعية، حواف خشنة قليلاً، واختيار من لونين إلى أربعة ألوان باستيلية منخفضة التشبّع مستخرجة من الصورة الأصلية.",
+    "when": "صور يومية بخلفية داكنة أو مزدحمة جداً: طبق فطور، فنجان قهوة، مطعم خافت الإضاءة أو سوق خضار.",
+    "tagline": "يختزل روح الصورة في رسمة شعبية معاصرة صغيرة ومستديرة، بألوان باستيل هادئة وحنين رقيق.",
     "look": "لا يبقى من صورتك إلا أوضح حدودها ونِسبها وعلاقاتها، وتُرسم منمنمة شعبية حديثة صغيرة هادئة: أشكال مستديرة مبسّطة فيها شيء من العفوية، ومنظور مسطّح، وتفاصيل رمزية، وما لم يُرسم يشارك في الحكاية أيضاً. تُرسم بالغواش المعتم البودري مع حبيبات قلم الشمع وضربات الفرشاة الجافة، ويبقى ملمس الورق وتفاوت خفيف في اللون وانزياح طباعي صغير وحواف غير منتظمة تماماً. الألوان من اثنين إلى أربعة من ألوان الباستيل الهادئة المأخوذة من الصورة، غالباً الأزرق البودري والعاجي الدافئ والأخضر النباتي مع لمسة صغيرة من الأحمر المرجاني. العنصر صغير جداً يحيط به فراغ أبيض واسع للغاية، وفي الأطراف كلمات قليلة صغيرة خفيفة.",
     "traits": [
-      "شعبي حديث",
+      "فن شعبي معاصر",
       "تبسيط مستدير",
-      "غواش بودري",
-      "حبيبات قلم الشمع",
-      "فراغ واسع جداً",
-      "باستيل هادئ"
+      "غواش بملمس مسحوقي",
+      "حبيبات الألوان الشمعية",
+      "مساحة بيضاء واسعة جداً",
+      "ألوان باستيل منخفضة التشبّع"
     ],
     "good": [
       "مشاهد هادئة فيها دفء الحياة اليومية: مزهرية عند النافذة، غسيل منشور في فناء، درب ريفي",

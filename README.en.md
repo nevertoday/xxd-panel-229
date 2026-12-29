@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 229｜Folk-Modern Quiet Miniature
+# XXD Panel 229｜Pastel Still Life · Dry-Brush Gouache · Baking Paper
 
 **Distils a photo into a small, rounded, pastel folk-modern illustration, quiet and nostalgic.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A market stall and a dark restaurant fill the frame, then shrink to a little corner picture on paper. Green leaves and a cat, missing from the original photo, have been added instead.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="Leave the whole upper-left corner open"><br><strong>Leave the whole upper-left corner open</strong><br>In the original restaurant photo, the dark ceiling, tables and chairs fill the frame. The finished image places the tables and chairs, screens and pendant lights in the middle, slightly to the right, leaving the whole upper-left corner empty. The off-white ground brings out the different heights: the pale yellow screens rise higher, and the pendant lights fall into a clear stagger.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="Realistic coffee in a crayon-drawn cup"><br><strong>Realistic coffee in a crayon-drawn cup</strong><br>In the black coffee image, pale blue crayon brushes in the rim and shadow, leaving rough, grainy edges. Outside the cup, there are only a few simple crayon lines; inside, the glossy coffee looks real enough to drink.</td>
+  </tr>
+</table>
+
+**Steal this trick:** An off-white ground and grey-green leaves make a quiet base; a small dab of warm orange or egg-yolk yellow catches the eye. When you write the prompt, choose two to four pastel colours and place the subject off to one corner. With such a plain ground, the warm colour pops.
+
+Copy this line:
+
+> Large areas of empty space on a grainy off-white paper ground, with a small subject placed off-centre in one corner; colour it with opaque, powdery gouache and dry crayon, with slightly rough edges, using two to four low-saturation pastel colours from the original image.
+
+**When to use it:** Everyday photos with a dark or cluttered background: a plate of breakfast, a cup of coffee, a dim restaurant or a market stall.
+
+**Formerly:** Folk-Modern Quiet Miniature<br>**Keywords:** Folk-modern · Rounded simplification · Powdery gouache · Crayon grain · Abundant white space · Soft pastels
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 229 prompt.
 
-- **What it looks like:** Only the most recognisable outline, proportions and relationships in your photo are kept and painted as a small, quiet folk-modern illustration: rounded, simplified forms with a touch of naivety, flat perspective and symbolic details, where what is left out also tells the story. It is painted in opaque, powdery gouache with crayon grain and dry brush, keeping paper texture, slightly uneven colour, small misregistration and imperfect edges. Colours are two to four soft, low-saturation pastels from the photo, usually powder blue, warm ivory and plant green, with a small touch of coral red. The subject is tiny, surrounded by a great deal of white space, with a few small, light words at the edges.
-- **Keywords:** Folk-modern · Rounded simplification · Powdery gouache · Crayon grain · Abundant white space · Soft pastels
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
